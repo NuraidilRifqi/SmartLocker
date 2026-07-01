@@ -6,3 +6,8 @@ Makan
 dekat
 mamak
 Jom!
+
+Nazeem 
+Belanja 
+Satu 
+Kelas
